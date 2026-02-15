@@ -1,0 +1,58 @@
+[
+  {"text":"next order ka address dikhao bhai","intent":"get_address","slots":{"order":"next"}},
+  {"text":"current order ka exact location chahiye","intent":"get_address","slots":{"order":"current"}},
+  {"text":"delivery address open nahi ho raha","intent":"get_address","slots":{}},
+  {"text":"agli order ka ghar kidhar hai","intent":"get_address","slots":{"order":"next"}},
+  {"text":"bhai order address missing lag raha","intent":"get_address","slots":{}},
+  {"text":"current delivery ka address batao","intent":"get_address","slots":{"order":"current"}},
+
+  {"text":"customer ko ek baar call karo","intent":"call_customer","slots":{}},
+  {"text":"bhai customer ka phone busy aa raha","intent":"call_customer","slots":{}},
+  {"text":"customer se contact nahi ho pa raha","intent":"call_customer","slots":{}},
+  {"text":"call option open karo customer ka","intent":"call_customer","slots":{}},
+  {"text":"custmer ka number dial karo","intent":"call_customer","slots":{}},
+  {"text":"customer ko phone lagana hai","intent":"call_customer","slots":{}},
+
+  {"text":"order delivered ho gaya update karo","intent":"mark_delivered","slots":{}},
+  {"text":"bhai delivery successfully complete","intent":"mark_delivered","slots":{}},
+  {"text":"customer ne order receive kar liya","intent":"mark_delivered","slots":{}},
+  {"text":"delivery ka status done karo","intent":"mark_delivered","slots":{}},
+  {"text":"order finish ho chuka","intent":"mark_delivered","slots":{}},
+  {"text":"bhai order close kar do","intent":"mark_delivered","slots":{}},
+
+  {"text":"order pickup ho chuka hai","intent":"mark_picked_up","slots":{}},
+  {"text":"restaurant se parcel le liya","intent":"mark_picked_up","slots":{}},
+  {"text":"pickup complete update karo bhai","intent":"mark_picked_up","slots":{}},
+  {"text":"order ab mere paas hai","intent":"mark_picked_up","slots":{}},
+  {"text":"hotel se order collect hua","intent":"mark_picked_up","slots":{}},
+  {"text":"pickup ka kaam done","intent":"mark_picked_up","slots":{}},
+
+  {"text":"traffic ki wajah se late hoga","intent":"report_delay","slots":{"issue":"traffic"}},
+  {"text":"bhai 10 min late pahuchunga","intent":"report_delay","slots":{"time":"10 min"}},
+  {"text":"order thoda delay ho raha","intent":"report_delay","slots":{}},
+  {"text":"restaurant ne late diya parcel","intent":"report_delay","slots":{"issue":"restaurant_delay"}},
+  {"text":"road jam hai thoda late","intent":"report_delay","slots":{"issue":"traffic"}},
+  {"text":"sorry delivery delay ho rahi","intent":"report_delay","slots":{}},
+
+  {"text":"navigation galat rasta dikha raha","intent":"navigation_help","slots":{}},
+  {"text":"bhai route samajh nahi aa raha","intent":"navigation_help","slots":{}},
+  {"text":"location tak ka rasta batao","intent":"navigation_help","slots":{}},
+  {"text":"map confuse kar raha hai","intent":"navigation_help","slots":{}},
+  {"text":"navigation help chahiye bhai","intent":"navigation_help","slots":{}},
+  {"text":"correct route dikhao","intent":"navigation_help","slots":{}},
+
+  {"text":"order ka item missing lag raha","intent":"order_issue","slots":{"issue":"missing_item"}},
+  {"text":"restaurant ne galat dish pack ki","intent":"order_issue","slots":{"issue":"wrong_order"}},
+  {"text":"parcel damaged condition mein hai","intent":"order_issue","slots":{"issue":"damaged"}},
+  {"text":"order mein problem aa gayi","intent":"order_issue","slots":{}},
+  {"text":"bhai order issue report karni hai","intent":"order_issue","slots":{}},
+  {"text":"item leak ho raha parcel se","intent":"order_issue","slots":{"issue":"damaged"}},
+
+  {"text":"customer available nahi mila","intent":"customer_unavailable","slots":{}},
+  {"text":"gate pe wait kiya customer nahi aaya","intent":"customer_unavailable","slots":{"location":"gate"}},
+  {"text":"customer phone nahi utha raha","intent":"customer_unavailable","slots":{}},
+  {"text":"ghar pe koi response nahi","intent":"customer_unavailable","slots":{}},
+  {"text":"customer unreachable aa raha","intent":"customer_unavailable","slots":{}},
+  {"text":"location pe customer nahi mila","intent":"customer_unavailable","slots":{}}
+]
+
